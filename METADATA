@@ -1,0 +1,16 @@
+name: "PathSpec"
+description:
+    "pathspec is a utility library for pattern matching of file paths. So far "
+    "this only includes Git's gitignore pattern matching."
+
+third_party {
+  identifier {
+    type: "Git"
+    value: "https://github.com/cpburnz/python-pathspec"
+    primary_source: true
+    version: "v1.0.4"
+  }
+  version: "v1.0.4"
+  last_upgrade_date { year: 2026 month: 3 day: 18 }
+  license_type: RECIPROCAL
+}
